@@ -1,0 +1,31 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f4f8;
+  padding: 40px;
+}
+
+.website {
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  max-width: 600px;
+  margin: auto;
+}
+
+h1 {
+  color: #163a63;
+}
+
+p {
+  color: #555555;
+  line-height: 1.8;
+}
+
+button {
+  background: #163a63;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
